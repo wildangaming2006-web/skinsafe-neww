@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinSafe - Sistem Informasi Skincare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+  
+  <header class="header">
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleSidebar()">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="header-logo">
+      <div class="logo-icon">
+        <img src="logo_utuh.png" alt="SkinSafe Logo">
+      </div>
+    </div>
+    <div class="header-title">Sistem Informasi Informasi Cerdas & Aman Memilih Kosmetika</div>
+    <nav class="header-nav">
+        <a onclick="showPage('dashboard')" class="nav-logo-link">
+    <img src="logo stifera.png" alt="SkinSafe Logo Nav" class="nav-logo-baru">
+  </a>
+      <a onclick="showPage('profil')">Profil</a>
+  <a onclick="openModal()">Tentang SkinSafe</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">Navigasi Utama</div>
+      <div class="sidebar-item active" onclick="showPage('dashboard')">
+        <span class="num"> 🏠 </span>Dashboard
+      </div>
+
+      <div class="sidebar-section">Materi Penyuluhan</div>
+      <div class="sidebar-item" onclick="showPage('menu1')"><span class="num">01</span> Pendahuluan Keamanan</div>
+      <div class="sidebar-item" onclick="showPage('menu2')"><span class="num">02</span> Mengenal Kulit Anda</div>
+      <div class="sidebar-item" onclick="showPage('menu3')"><span class="num">03</span> Jenis Sediaan Kosmetik</div>
+      <div class="sidebar-item" onclick="showPage('menu4')"><span class="num">04</span> Komposisi Bahan</div>
+      <div class="sidebar-item" onclick="showPage('menu5')"><span class="num">05</span> Cara Memilih Produk</div>
+      <div class="sidebar-item" onclick="showPage('menu6')"><span class="num">06</span> Kombinasi Skincare</div>
+      <div class="sidebar-item" onclick="showPage('menu7')"><span class="num">07</span> Efek Samping & Solusi</div>
+      <div class="sidebar-item" onclick="showPage('menu8')"><span class="num">08</span> Alur Pelaporan Efek</div>
+      <div class="sidebar-section">Waspada & Strategi</div>
+      <div class="sidebar-item" onclick="showPage('menu9')"><span class="num">09</span> Bahaya Produk Ilegal</div>
+      <div class="sidebar-item" onclick="showPage('menu10')"><span class="num">10</span> Kosmetika Remaja</div>
+      <div class="sidebar-item" onclick="showPage('menu11')"><span class="num">11</span> Strategi Penyuluhan</div>
+
+      <div class="sidebar-contact">
+        <h4>Layanan Pengaduan</h4>
+        <p>
+          <img src="alamat.png" alt="Icon Alamat"> 
+          <span><strong>Alamat:</strong> Jl. Medoho III No.2, Siwalan, Kec. Gayamsari, Kota Semarang, Jawa Tengah 50162</span>
+        </p>
+        <p>
+          <img src="no tlp.png" alt="Icon Telepon"> 
+          <span><strong>No tlp:</strong> (024) 6747012</span>
+        </p>
+        <p>
+          <img src="email.png" alt="Icon Email"> 
+          <span><strong>Email:</strong> stiferasemarang@gmail.com</span>
+        </p>
+    </aside>
+
+    <main class="main">
+      <div id="page-dashboard" class="page active">
+        <div class="dash-welcome">
+          <div class="dash-welcome-text">
+            <h2>Selamat Datang di SkinSafe</h2>
+            <p>Sistem informasi interaktif penyuluhan keamanan kosmetika dan penggunaan skincare secara cerdas berdasarkan regulasi resmi Badan Pengawas Obat dan Makanan (BPOM).</p>
+            <div class="dash-welcome-badge">🛡️ Terintegrasi Panduan Literasi Kesehatan Kulit Nasional</div>
+          </div>
+          
+          <div class="dash-welcome-logo-baru">
+            <img src="foto dashboard.png" alt="Logo SkinSafe">
+          </div>
+        </div>
+
+        <div class="section-title"><span class="icon">📚</span> Modul & Topik Pembelajaran Utama</div>
+        
+    <div class="topics-grid">
+          
+          <div class="topic-card" onclick="showPage('menu1')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#FAF0F2,#FAD4DC);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#B85070" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div class="tc-num" style="background:#E91E63;">1</div>
+            <p>Pendahuluan & Konsep Dasar Keamanan</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu2')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#FDF4EC,#FAE0CC);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#C8956C" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg></div>
+            <div class="tc-num" style="background:#F39C12;">2</div>
+            <p>Mengenal Fisiologi Kulit & Struktur</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu3')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#EEF2FA,#C5D5F0);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#2E7FC1" stroke-width="2"><path d="M6 2v20M18 2v20M6 6h12M6 18h12M6 12h12"/></svg></div>
+            <div class="tc-num" style="background:#2980B9;">3</div>
+            <p>Jenis Sediaan Kosmetika</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu4')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#EEF2FA,#CCD8EE);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#4A7A9B" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+            <div class="tc-num" style="background:#4A7A9B;">4</div>
+            <p>Komposisi & Bahan Baku Bahaya</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu5')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#F4F0FA,#DCCCEA);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#7B6FA0" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <div class="tc-num" style="background:#9B59B6;">5</div>
+            <p>Cara Cerdas Memilih Produk</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu6')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#EEF2FA,#C5D5F0);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#2E5BA8" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg></div>
+            <div class="tc-num" style="background:#27AE60;">6</div>
+            <p>Kombinasi Bahan Kandungan</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu7')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#E8F8F5,#A3E4D7);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#16A085" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+            <div class="tc-num" style="background:#1ABC9C;">7</div>
+            <p>Efek Samping & Gejala Ketidakcocokan</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu8')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#FEF9E7,#F9E79F);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#D4AC0D" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <div class="tc-num" style="background:#F1C40F;">8</div>
+            <p>Regulasi & Standardisasi BPOM</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu9')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#FBEEE6,#F5CBA7);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#E67E22" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+            <div class="tc-num" style="background:#E67E22;">9</div>
+            <p>Tips Penanganan & Pertolongan Pertama</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu10')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#FDEDEC,#F9D5D5);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#C0392B" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <div class="tc-num" style="background:#E74C3C;">10</div>
+            <p>Studi Kasus & Analisis Produk Edukatif</p>
+          </div>
+
+          <div class="topic-card" onclick="showPage('menu11')">
+            <div class="tc-icon" style="background:linear-gradient(135deg,#EAEDED,#D5DBDB);"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#7F8C8D" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <div class="tc-num" style="background:#7F8C8D;">11</div>
+            <p>Kesimpulan, Evaluasi & Ringkasan Modul</p>
+          </div>
+
+        </div>
+
+        <div class="dash-tips">
+          <div class="tip-item">🛡️ <p>Selalu gunakan jurus "KLIK" sebelum membeli produk kosmetika atau obat luar.</p></div>
+          <div class="tip-item">💡 <p>Konsultasikan keluhan kulit berat kepada Dokter Spesialis Kulit (Sp.DVE).</p></div>
+        </div>
+      </div>
+
+      <div id="page-menu1" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🏛️</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Pendahuluan Kosmetika dan Skincare Aman</h2></div>
+        </div>
+        
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu1',0)"><div class="ov-icon"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#B85050" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div class="ov-num" style="background:#E74C3C;">A</div><p>Latar Belakang & Regulasi Hukum</p></div>
+          <div class="ov-card" onclick="switchTab('menu1',1)"><div class="ov-icon"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#C8956C" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div><div class="ov-num" style="background:#F39C12;">B</div><p>Definisi Kosmetika Resmi Perundangan</p></div>
+          <div class="ov-card" onclick="switchTab('menu1',2)"><div class="ov-icon"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#2E7FC1" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="ov-num" style="background:#2ECC71;">C</div><p>Penggolongan Kosmetika (BPOM)</p></div>
+          <div class="ov-card" onclick="switchTab('menu1',3)"><div class="ov-icon"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4A7A9B" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="ov-num" style="background:#2980B9;">D</div><p>Peran Tenaga Kesehatan Publik</p></div>
+          <div class="ov-card" onclick="switchTab('menu1',4)"><div class="ov-icon"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#7B6FA0" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="#7B6FA0"/></svg></div><div class="ov-num" style="background:#9B59B6;">E</div><p>Tujuan & Ruang Lingkup Buku</p></div>
+        </div>
+
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu1">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity:0.4"><path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/></svg>
+            <p>Klik salah satu kartu di atas untuk melihat penjelasannya</p>
+          </div>
+
+          <div class="tab-panel" data-menu="menu1" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">⚖️</span> A. Latar Belakang & Regulasi Hukum</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Meningkatnya kesadaran masyarakat akan kesehatan wajah memicu lonjakan pasar kosmetika di Indonesia. Namun, fenomena ini dimanfaatkan oleh produsen nakal untuk mengedarkan produk kosmetika ilegal, palsu, dan mengandung obat keras yang membahayakan kesehatan kulit jangka panjang. Oleh karena itu, pemerintah menerapkan payung hukum yang sangat ketat guna melindungi hak-hak konsumen dan memastikan mutu produk yang beredar di pasaran.</p>
+              <ul class="check-list">
+                <li><span class="ci">📜</span> <strong>Undang-Undang RI No. 17 Tahun 2023 tentang Kesehatan:</strong> Mengatur sanksi pidana berat bagi pihak yang memproduksi atau mengedarkan sediaan farmasi (termasuk kosmetika) tanpa izin edar resmi.</li>
+                <li><span class="ci">🏛️</span> <strong>Peraturan Badan Pengawas Obat dan Makanan (BPOM):</strong> Menetapkan ambang batas keamanan bahan baku baku sediaan, kewajiban uji klinis, dan standardisasi proses produksi kosmetika (CPKB).</li>
+                <li><span class="ci">🛡️</span> <strong>Perlindungan Hak Konsumen:</strong> Menjamin hak mutlak masyarakat untuk mendapatkan informasi komposisi yang jujur, keamanan penggunaan, serta jaminan mutu sediaan yang tinggi.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-menu="menu1" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">📖</span> B. Definisi Kosmetika Resmi Perundangan</div>
+              <div class="alert alert-info" style="margin-bottom:12px;">
+                Berdasarkan peraturan perundang-undangan dan standardisasi BPOM, kosmetika diartikan sebagai setiap bahan atau sediaan yang dimaksudkan untuk digunakan pada seluruh bagian luar tubuh manusia (seperti epidermis, rambut, kuku, bibir, organ genital bagian luar) atau gigi dan mukosa mulut.
+              </div>
+              <ul class="check-list">
+                <li><span class="ci">✨</span> <strong>Fungsi Utama Sediaan:</strong> Ditujukan khusus untuk membersihkan kotoran, mewangikan tubuh, mengubah penampilan fisik agar lebih menarik, memperbaiki atau mengurangi bau badan, serta melindungi dan memelihara tubuh pada kondisi optimal.</li>
+                <li><span class="ci">❌</span> <strong>Batas Tegas Kedokteran:</strong> Kosmetika mutlak bukan merupakan obat. Produk kosmetika dilarang keras mencantumkan klaim terapeutik yang dapat menyembuhkan, mengobati, atau mendiagnosis penyakit kulit tertentu.</li>
+                <li><span class="ci">🧬</span> <strong>Mekanisme Aplikasi:</strong> Zat aktif kosmetika hanya diperbolehkan bekerja secara topikal pada lapisan sel mati luar kulit (epidermis) untuk merawat dan memperindah penampilan tanpa memengaruhi metabolisme sistemik tubuh secara menyeluruh.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-menu="menu1" data-idx="2">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🧬</span> C. Penggolongan Kosmetika (BPOM)</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Badan Pengawas Obat dan Makanan (BPOM) secara ketat membagi sediaan kosmetika menjadi beberapa penggolongan ilmiah berdasarkan tingkat risiko penggunaan bagi kesehatan manusia, area aplikasi sediaan pada tubuh, serta cara pembuatan produk.</p>
+              <ul class="check-list">
+                <li><span class="ci">🛡️</span> <strong>Kosmetika Golongan A:</strong> Merupakan sediaan kosmetika yang digunakan untuk bayi, produk yang diaplikasikan di area sekitar mata, mukosa mulut, organ intim, atau mengandung bahan dengan konsentrasi yang dibatasi ketat oleh regulasi.</li>
+                <li><span class="ci">🧴</span> <strong>Kosmetika Golongan B:</strong> Merupakan sediaan kosmetika yang digunakan untuk orang dewasa dan tidak diaplikasikan pada area mukosa sensitif tubuh (seperti losion tubuh umum atau sediaan pewangi biasa).</li>
+                <li><span class="ci">🧪</span> <strong>Sediaan Notifikasi:</strong> Penggolongan ini mempermudah sistem pemantauan berkala (post-market vigilance) untuk memastikan seluruh produsen mematuhi batasan teknis komposisi zat aktif demi menjaga keselamatan konsumen.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-menu="menu1" data-idx="3">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🏥</span> D. Peran Tenaga Kesehatan Publik</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Tenaga kesehatan publik (seperti Tenaga Teknis Kefarmasian, Apoteker, dan Penyuluh Kesehatan) memegang peranan krusial sebagai benteng pertahanan pertama dalam membangun budaya literasi kosmetika yang sehat di lingkungan masyarakat luas.</p>
+              <ul class="check-list">
+                <li><span class="ci">📢</span> <strong>Edukator Utama:</strong> Memberikan edukasi berbasis ilmiah kepada konsumen agar mampu memilih sediaan kosmetika yang sesuai dengan karakteristik anatomi kulit mereka.</li>
+                <li><span class="ci">🕵️</span> <strong>Pengawas Independen:</strong> Membantu memantau peredaran kosmetika ilegal di pasar rakyat atau platform belanja digital, serta melaporkan temuan produk mencurigakan kepada instansi berwenang.</li>
+                <li><span class="ci">🤝</span> <strong>Konsultan Keamanan:</strong> Menjadi jembatan rujukan ilmiah saat konsumen mengalami reaksi efek samping buruk, serta memandu tata cara pemulihan dasar kulit secara tepat dan rasional.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-menu="menu1" data-idx="4">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🎯</span> E. Tujuan & Ruang Lingkup Buku Panduan</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Sistem informasi dan modul panduan ini disusun secara sistematis dengan tujuan memutus mata rantai penyebaran kosmetika ilegal berbahaya melalui penguatan kesadaran kritis masyarakat pengguna produk kecantikan.</p>
+              <ul class="check-list">
+                <li><span class="ci">📖</span> <strong>Pondasi Keilmuan:</strong> Menyajikan informasi ilmiah populer mengenai mekanisme kerja sel kulit, formulasi kimia kosmetika esensial, hingga panduan mencampur bahan aktif secara aman.</li>
+                <li><span class="ci">💡</span> <strong>Keterampilan Praktis:</strong> Melatih keterampilan praktis masyarakat dalam menerapkan teknik verifikasi mandiri menggunakan alat bantu digital resmi pemerintah.</li>
+                <li><span class="ci">🌱</span> <strong>Sasaran Strategis:</strong> Mencakup seluruh lapisan usia konsumen, mulai dari edukasi dini bagi remaja yang rentan FOMO tren kosmetik, hingga pemberdayaan kader posyandu dan PKK.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu2" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🔬</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Mengenal Kulit Anda & Fisiologi Struktur</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu2',0)"><div class="ov-icon">🧬</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Struktur Lapisan Kulit</p></div>
+          <div class="ov-card" onclick="switchTab('menu2',1)"><div class="ov-icon">💧</div><div class="ov-num" style="background:#F39C12;">B</div><p>Fungsi Proteksi Kulit</p></div>
+          <div class="ov-card" onclick="switchTab('menu2',2)"><div class="ov-icon">✨</div><div class="ov-num" style="background:#2ECC71;">C</div><p>Jenis & Karakteristik Kulit</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu2"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu2" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🔬</span> A. Struktur Lapisan Kulit Secara Mendalam</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Kulit merupakan organ hidup terbesar pada tubuh manusia yang memiliki struktur biologis kompleks. Kulit terbagi menjadi tiga lapisan utama yang saling berkoordinasi secara aktif:</p>
+              <ul class="check-list">
+                <li><strong>Epidermis (Lapisan Terluar):</strong> Lapisan nonseluler tipis yang terus memperbarui dirinya (deskuamasi) setiap 28 hari. Terdiri dari <em>Stratum Korneum</em> (lapisan tanduk mati pembentuk pertahanan mekanis) hingga <em>Stratum Basale</em> tempat bermukimnya sel melanosit yang memproduksi melanin penentu warna alami kulit Anda.</li>
+                <li><strong>Dermis (Lapisan Tengah):</strong> Bertindak sebagai fondasi struktural kulit yang tebal. Di dalam dermis terkandung jaringan protein kolagen (penjaga kekencangan) dan elastin (penjaga elastisitas kelenturan), pembuluh saraf, saluran kelenjar minyak (sebasea), kelenjar keringat, serta akar folikel rambut.</li>
+                <li><strong>Hipodermis / Subkutan (Lapisan Terdalam):</strong> Lapisan yang didominasi oleh jaringan adiposa (sel lemak). Lapisan ini berfungsi krusial sebagai cadangan energi tubuh, isolator pengatur suhu tubuh alami, serta bantalan pelindung organ dalam terhadap benturan fisik luar.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu2" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🛡️</span> B. Fungsi Proteksi Kulit & Skin Barrier</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Kulit menjalankan fungsi vital sebagai garis pertahanan pertama (Biological Shield) tubuh dari ancaman dunia luar melalui mekanisme perlindungan yang sangat terstruktur:</p>
+              <ul class="check-list">
+                <li><strong>Lapisan Mantle Asam (Acid Mantle):</strong> Di atas permukaan epidermis terdapat lapisan emulsi alami cairan kelenjar keringat dan sebum yang memiliki pH ideal cenderung asam (berkisar antara 4.5 - 5.5). Sifat asam organik ini berfungsi mematikan bakteri patogen, virus, dan jamur berbahaya agar tidak menginfeksi kulit.</li>
+                <li><strong>Matriks Lipid Inseluler:</strong> Bagian semen pengikat sel kulit yang kaya akan ceramide, kolesterol bebas, dan asam lemak esensial. Matriks ini menjaga kadar air internal agar tidak mudah menguap ke udara luar bebas.</li>
+                <li><strong>Pencegahan TEWL (Transepidermal Water Loss):</strong> Ketika sawar kulit (*skin barrier*) ini dirusak oleh pembersih wajah korosif ber-pH tinggi, kulit akan kehilangan cairan internal secara masif, memicu dehidrasi ekstrem, peradangan hebat, dan infeksi mikroba penyebab jerawat parah.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu2" data-idx="2">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">💆</span> C. Jenis & Karakteristik Kulit Manusia</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Mengenali tipe genetik dan kondisi kulit merupakan syarat mutlak sebelum menentukan sediaan kosmetika agar tidak menimbulkan efek kontraindikasi:</p>
+              <ul class="check-list">
+                <li><strong>Kulit Normal:</strong> Memiliki tingkat hidrasi air dan sekresi minyak yang seimbang sempurna. Tekstur kulit halus, pori-pori kecil samar, jarang mengalami noda jerawat, dan memiliki toleransi bahan aktif yang baik.</li>
+                <li><strong>Kulit Kering (Dry Skin):</strong> Kekurangan pasokan sebum alami. Permukaan kulit terasa kasar, kusam, bersisik halus, timbul rasa kaku tertarik setelah membasuh wajah, dan rentan mengalami penuaan dini berupa garis halus.</li>
+                <li><strong>Kulit Berminyak (Oily Skin):</strong> Akibat hiperaktivitas kelenjar sebasea. Wajah tampak mengkilap memantulkan cahaya terutama di area T-Zone, pori-pori membesar, dan sangat rentan mengalami penyumbatan komedo serta peradangan jerawat.</li>
+                <li><strong>Kulit Kombinasi:</strong> Kondisi di mana area T-Zone (dahi, hidung, dagu) menunjukkan karakteristik berminyak, sedangkan area U-Zone (pipi dan rahang) cenderung kering atau normal.</li>
+                <li><strong>Kulit Sensitif:</strong> Kondisi penurunan fungsi sawar kulit yang ekstrem. Kulit sangat mudah mengalami kemerahan, rasa gatal menyengat, sensasi terbakar, atau terkelupas saat terpapar bahan kimia pewangi, alkohol buruk, atau perubahan cuaca.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu3" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🧴</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Jenis Sediaan Kosmetika & Cara Kerjanya</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu3',0)"><div class="ov-icon">🧼</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Sediaan Pembersih</p></div>
+          <div class="ov-card" onclick="switchTab('menu3',1)"><div class="ov-icon">🧴</div><div class="ov-num" style="background:#F39C12;">B</div><p>Sediaan Pelembab</p></div>
+          <div class="ov-card" onclick="switchTab('menu3',2)"><div class="ov-icon">☀️</div><div class="ov-num" style="background:#2ECC71;">C</div><p>Sediaan Tabir Surya</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu3"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu3" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🧼</span> A. Sediaan Pembersih (Cleansing Agent)</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Formulasi pembersih wajah dirancang secara khusus menggunakan molekul surfaktan ringan untuk mengikat kotoran polar (larut air seperti debu dan keringat) serta kotoran non-polar (larut minyak seperti sebum alami dan residu makeup kosmetik). Ilmu dermatologi modern sangat merekomendasikan metode **Double Cleansing**:</p>
+              <ul class="check-list">
+                <li><strong>Tahap Pertama (First Cleanser):</strong> Menggunakan pembersih berbasis minyak (*cleansing oil, cleansing balm*, atau *micellar water*) untuk melarutkan sisa kosmetik tahan air, minyak berlebih, dan lapisan saringan tabir surya yang melekat kuat di kulit.</li>
+                <li><strong>Tahap Kedua (Second Cleanser):</strong> Mengikuti pembasuhan menggunakan sabun pencuci wajah (*facial wash*) berbasis air guna membersihkan residu sisa kotoran tahap pertama secara tuntas, tanpa mengikis kelembaban esensial kulit.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu3" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">💦</span> B. Sediaan Pelembab (Moisturizer Mechanisms)</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Sediaan pelembab bekerja mempertahankan kadar air internal di dalam jaringan sel epidermis melalui tiga mekanisme komponen kimia penyusunnya:</p>
+              <ul class="check-list">
+                <li><strong>Humektan (Penarik Air):</strong> Bahan aktif hidrofilik seperti *Glycerin, Hyaluronic Acid, Propylene Glycol*, dan *Panthenol* yang secara aktif bekerja menarik molekul air dari udara luar atau dari jaringan dermis terdalam untuk menghidrasi sel epidermis.</li>
+                <li><strong>Emolien (Pelembut Permukaan):</strong> Bahan lipid seperti *Ceramide, Squalane, Cholesterol*, dan minyak nabati yang mengisi celah kosong di antara sel-sel tanduk yang meregang akibat kering agar permukaan kulit kembali halus, empuk, dan lentur.</li>
+                <li><strong>Oklusif (Pengunci Hidrasi):</strong> Bahan berbasis hidrofobik tebal seperti *Petrolatum (Vaseline), Mineral Oil*, atau *Dimethicone* yang membentuk lapisan film tipis kedap air di atas permukaan kulit guna memblokir proses penguapan air keluar.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu3" data-idx="2">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">☀️</span> C. Sediaan Tabir Surya (Sunscreen) & Indikator Proteksi</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Sinar matahari memancarkan gelombang radiasi ultraviolet berbahaya yang wajib ditangkal menggunakan sediaan tabir surya (*sunscreen*) guna mencegah kerusakan DNA sel kulit:</p>
+              <ul class="check-list">
+                <li><strong>Radiasi UVA (Aging / Penuaan):</strong> Memiliki panjang gelombang panjang yang mampu menembus awan dan kaca jendela hingga masuk ke dalam lapisan dermis. Radiasi ini merusak jaringan serat kolagen, memicu flek hitam melasma, kerutan dalam, serta penuaan dini. Indikator penangkalnya ditunjukkan oleh nilai **PA (Protection Grade of UVA)**, semakin banyak tanda plus (PA++++), semakin tinggi perlindungannya.</li>
+                <li><strong>Radiasi UVB (Burning / Luka Bakar):</strong> Memiliki gelombang lebih pendek yang merusak lapisan luar epidermis. Radiasi ini memicu kulit terbakar kemerahan (*sunburn*), menggelapkan warna kulit instant, dan memicu kanker kulit melanosit. Indikator penangkalnya diukur lewat angka **SPF (Sun Protection Factor)** yang mengindikasikan durasi kelipatan ketahanan kulit Anda terhadap sengatan UVB.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu4" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🧪</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Komposisi Bahan & Identifikasi Bahaya</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu4',0)"><div class="ov-icon">📝</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Bahan Aktif Populer</p></div>
+          <div class="ov-card" onclick="switchTab('menu4',1)"><div class="ov-icon">⚠️</div><div class="ov-num" style="background:#F39C12;">B</div><p>Bahan Berbahaya Dilarang</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu4"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu4" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">💎</span> A. Bahan Aktif Populer Sesuai Regulasi Aman</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Bahan aktif fungsional berikut ini dinyatakan legal dan aman digunakan dalam formulasi kosmetika publik selama memenuhi batasan persentase konsentrasi resmi yang ditetapkan oleh standar BPOM:</p>
+              <ul class="check-list">
+                <li><strong>Niacinamide (Vitamin B3):</strong> Bahan multi-fungsi mencerahkan warna kulit melalui penghambatan transfer melanosit, memperkuat sawar lipid ceramide kulit, dan mengendalikan ekskresi minyak berlebih.</li>
+                <li><strong>Salicylic Acid (BHA):</strong> Asam larut minyak (*lipofilik*) yang mampu melakukan penetrasi masuk ke dalam folikel pori terdalam untuk mengeksfoliasi sel kulit mati, mengurai sumbatan komedo, dan meredakan peradangan jerawat.</li>
+                <li><strong>Retinol (Turunan Vitamin A):</strong> Bahan baku baku emas (*golden standard*) anti-penuaan yang mempercepat siklus pergantian sel kulit baru di lapisan epidermis serta menstimulasi pembentukan kolagen baru di lapisan dermis.</li>
+                <li><strong>Hyaluronic Acid:</strong> Polimer alami makromolekul yang memiliki kemampuan mengikat air hingga seribu kali lipat dari bobot molekulnya sendiri, memberikan efek hidrasi instan yang kenyal (*plumping*).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu4" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🚨</span> B. Bahan Kimia Berbahaya & Dilarang Keras Keras (BPOM)</div>
+              <div class="alert alert-danger" style="margin-bottom:12px;">
+                <strong>Peringatan Keamanan Publik:</strong> Jangan pernah membeli atau menggunakan kosmetika tanpa merek atau krim racikan ilegal yang terindikasi mengandung bahan kimia berbahaya berikut ini:
+              </div>
+              <ul class="check-list">
+                <li><strong>Merkuri / Raksa (Logam Berat HG):</strong> Sering dicampurkan pada krim pemutih ilegal karena kemampuannya menghambat enzim tirokinase secara instan untuk menghentikan melanosit. Dampak sistemiknya sangat fatal: merusak susunan jaringan saraf pusat, memicu gagal ginjal kronis, bersifat teratogenik merusak janin, dan memicu kanker.</li>
+                <li><strong>Hidrokuinon (Hydroquinone - Obat Keras):</strong> Merupakan zat pemutih bercak hitam yang digolongkan sebagai obat keras medis. Penggunaan hidrokuinon dosis tinggi tanpa resep pengawasan dokter spesialis kulit dalam sediaan kosmetik jangka panjang memicu efek samping **Okhronosis Eksogen** (kulit rusak, membiru kehitaman permanen dan kehilangan pigmen).</li>
+                <li><strong>Kortikosteroid (Steroid):</strong> Penyalahgunaan steroid dalam kosmetik pemutih instan menyebabkan efek kecanduan kulit, penipisan jaringan kulit wajah ekstrem (*atrofi*), guratan pembuluh darah pecah (*telangiektasis*), serta memicu timbulnya jerawat steroid (*steroid acne*) yang parah.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu5" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🛒</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Cara Cerdas Memilih Produk Kosmetik</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu5',0)"><div class="ov-icon">🕵️</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Jurus KLIK BPOM</p></div>
+          <div class="ov-card" onclick="switchTab('menu5',1)"><div class="ov-icon">🏷️</div><div class="ov-num" style="background:#F39C12;">B</div><p>Membaca Label Produk</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu5"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu5" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🛡️</span> A. Penerapan Praktis Jurus KLIK BPOM</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">BPOM merumuskan panduan baku langkah pemeriksaan mandiri bernama Jurus KLIK sebelum Anda memutuskan membeli produk kosmetika apa pun:</p>
+              <ul class="check-list">
+                <li><strong>K - KEMASAN:</strong> Amati wadah fisik secara mendalam. Pastikan botol atau tube dalam kondisi tersegel rapat sempurna, tidak penyok, tidak bocor, warna wadah tidak pudar, dan tidak ada tanda-atanda rekondisi ulang.</li>
+                <li><strong>L - LABEL:</strong> Pastikan label memuat informasi penting seperti nama varian produk, kegunaan sediaan, cara pemakaian, daftar komposisi bahan lengkap, serta alamat badan hukum produsen atau importir Indonesia.</li>
+                <li><strong>I - IZIN EDAR:</strong> Cek keberadaan Nomor Notifikasi resmi BPOM yang valid, terdiri dari kode 2 huruf alfabet diikuti 11 digit angka matematis unik (Contoh format: NA12345678901).</li>
+                <li><strong>K - KADALUWARSA:</strong> Selalu pastikan tanggal kedaluwarsa produk (*Expiry Date*) tercetak jelas dan carilah produk yang berjarak aman jauh dari batas tanggal akhir pemakaian tersebut.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu5" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🧐</span> B. Cara Membaca Label Informasi Internasional</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Membaca kemasan belakang produk kosmetika memerlukan ketelitian khusus berdasarkan standar konvensi internasional:</p>
+              <ul class="check-list">
+                <li><strong>Urutan Komposisi (Ingredients List):</strong> Penulisan daftar bahan baku diurutkan secara wajib berdasarkan persentase konsentrasi muatan tertinggi hingga ke muatan yang paling rendah. Komposisi teratas biasanya ditempati air (*Aqua*).</li>
+                <li><strong>Simbol PAO (Period After Opening):</strong> Ditandai dengan grafik gambar stoples jar kosmetik dengan tutup terbuka yang berisi simbol angka diikuti huruf M (Contoh: 12M). Artinya, produk tersebut hanya aman digunakan maksimal selama 12 bulan saja terhitung semenjak segel pertama kali dibuka oleh konsumen.</li>
+                <li><strong>Nomor Bets Produksi (Batch Number):</strong> Kode produksi unik cetakan pabrik yang berfungsi penting untuk melacak riwayat orisinalitas pembuatan komoditas sediaan jika terjadi kasus penarikan massal oleh instansi BPOM.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu6" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🔄</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Kombinasi Kandungan Skincare</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu6',0)"><div class="ov-icon">✅</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Kombinasi yang Dianjurkan</p></div>
+          <div class="ov-card" onclick="switchTab('menu6',1)"><div class="ov-icon">❌</div><div class="ov-num" style="background:#F39C12;">B</div><p>Kombinasi Pantangan</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu6"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu6" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🌟</span> A. Kombinasi Kandungan Skincare yang Sinergis</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Memadukan beberapa senyawa aktif kimia kosmetika secara cerdas dapat memicu efek percepatan perbaikan kondisi sel kulit secara berlipat ganda tanpa memicu konflik formula:</p>
+              <ul class="check-list">
+                <li><strong>Retinol + Hyaluronic Acid / Ceramide:</strong> Molekul pelembab hidrasi murni akan meredam efek pengelupasan (*dryness*) dan peradangan mikro akibat kerja retinol, tanpa mengganggu kinerja konversi asam retinoat di sel kulit.</li>
+                <li><strong>Vitamin C + Tabir Surya (Sunscreen):</strong> Senyawa antioksidan asam askorbat dari Vitamin C bekerja menetralkan radikal bebas oksigen akibat paparan UV yang gagal disaring secara penuh oleh lapisan tabir surya di pagi hari.</li>
+                <li><strong>Niacinamide + Salicylic Acid (BHA):</strong> Zat asam BHA bertugas membersihkan endapan minyak sebum di dalam dinding pori, sedangkan Niacinamide bekerja memperkecil ukuran pori serta meredakan kemerahan pasca-eksfoliasi.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu6" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">💥</span> B. Kombinasi Kandungan yang Menimbulkan Kontraindikasi</div>
+              <div class="alert alert-warning" style="margin-bottom:12px;">
+                <strong>Aturan Pantangan Penggabungan:</strong> Dilarang keras mengaplikasikan beberapa zat asam agresif secara bersamaan dalam satu slot waktu pemakaian untuk mencegah kerusakan total lapisan proteksi alami wajah.
+              </div>
+              <ul class="check-list">
+                <li><strong>Retinol + Eksfoliator Kimia (AHA/BHA):</strong> Karena kedua senyawa ini memiliki fungsi dominan mempercepat pengikisan sel kulit mati atas, pemakaian bersamaan memicu kondisi **Over-Exfoliation** (kulit menipis drastis, perih menyengat, merah membara, dan mengelupas parah).</li>
+                <li><strong>Vitamin C (Asam L-Askorbat) + Retinol:</strong> Vitamin C membutuhkan kondisi pH asam rendah untuk stabil, sementara Retinol bekerja optimal pada pH netral. Pencampuran langsung membuat keduanya saling menetralkan struktur kimia, tidak berfungsi, serta memicu iritasi (Solusi: Gunakan Vit C di pagi hari, Retinol khusus di malam hari).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu7" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🤕</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Efek Samping & Solusi Penanganan</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu7',0)"><div class="ov-icon">⚠️</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Purging vs Breakout</p></div>
+          <div class="ov-card" onclick="switchTab('menu7',1)"><div class="ov-icon">🛑</div><div class="ov-num" style="background:#F39C12;">B</div><p>Pertolongan Pertama Iritasi</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu7"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu7" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🔍</span> A. Membedakan Reaksi Purging vs Breakout</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Konsumen wajib memahami perbedaan klinis antara percepatan regenerasi kulit (*purging*) dengan ketidakcocokan formula (*breakout*) agar tidak salah dalam mengambil keputusan medis:</p>
+              <ul class="check-list">
+                <li><strong>Purging (Pembersihan Kulit):</strong> Merupakan reaksi adaptasi yang timbul akibat penggunaan produk yang memicu *cell turnover* (seperti AHA, BHA, Retinol). Komedo tersembunyi didorong naik ke permukaan berupa jerawat kecil cepat matang. Karakteristik utamanya: hanya muncul di area wajah yang biasa berjerawat dan mereda dalam kurun waktu 4-6 minggu. <strong>(Solusi: Pemakaian produk dilanjutkan hingga kulit bersih)</strong>.</li>
+                <li><strong>Breakout (Alergi / Iritasi Nyata):</strong> Merupakan bentuk penolakan biologis kulit terhadap kandungan formula kosmetik (seperti minyak oklusif berat yang menyumbat pori). Karakteristik utamanya: papul peradangan muncul secara masif di area baru yang sebelumnya tidak pernah berjerawat, terasa sangat gatal, nyeri, dan menetap lama. <strong>(Solusi: Wajib hentikan total penggunaan produk tersebut)</strong>.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu7" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🚑</span> B. Protokol Pertolongan Pertama Gejala Iritasi Kosmetik</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Apabila kulit Anda mendadak mengalami sensasi panas terbakar, bengkak, gatal menyengat, atau memerah hebat sesaat setelah mengaplikasikan kosmetika baru, segera terapkan protokol darurat berikut:</p>
+              <ol class="check-list">
+                <li><strong>Bilas Detoksifikasi:</strong> Segera basuh wajah menggunakan air sejuk mengalir secara berulang guna meluruhkan sisa-sisa produk kimia yang tertinggal di permukaan kulit.</li>
+                <li><strong>Mode Puasa Skincare (Skincare Fasting):</strong> Hentikan total penggunaan serum aktif, krim pencerah, masker wajah, dan kosmetik dekoratif makeup selama minimal 7 hari ke depan.</li>
+                <li><strong>Terapkan Basic Skincare Polos:</strong> Jalankan diet skincare minimalis yang berfokus pada penyembuhan sawar kulit, meliputi: Sabun cuci muka non-SLS ber-pH seimbang, pelembab penenang polos (*soothing cream* mengandung *Centella Asiatica, Allantoin*, atau *Ceramide*), serta tabir surya fisik murni di siang hari.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu8" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">📞</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Alur Pelaporan Efek Samping Kosmetik</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu8',0)"><div class="ov-icon">📋</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Mekanisme Pengaduan</p></div>
+          <div class="ov-card" onclick="switchTab('menu8',1)"><div class="ov-icon">📲</div><div class="ov-num" style="background:#F39C12;">B</div><p>Aplikasi BPOM Mobile</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu8"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu8" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🏢</span> A. Mekanisme Pengaduan & Pelaporan Efek Samping Resmi</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Masyarakat memiliki hak perlindungan penuh untuk melaporkan kosmetika ilegal, produk kedaluwarsa yang dipalsukan, maupun kejadian efek samping kosmetika yang merugikan (KOSMESVIGILANS) melalui kanal resmi BPOM nasional:</p>
+              <ul class="check-list">
+                <li><strong>Layanan Halo BPOM 1500533:</strong> Pusat panggilan interaktif nasional untuk berkonsultasi, mengadukan sediaan farmasi berbahaya, maupun menanyakan keaslian produk.</li>
+                <li><strong>WhatsApp Resmi Pengaduan:</strong> Mengirimkan laporan pengaduan tertulis disertai bukti fisik dokumentasi ke nomor **0812-1999-9533**.</li>
+                <li><strong>Kanal Surel Elektronik:</strong> Mengirimkan berkas kronologi medis, foto kemasan, dan bukti pembelian produk ke alamat email **halobpom@pom.go.id** atau mendatangi Kantor Balai Besar POM terdekat di kota Anda.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu8" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">📱</span> B. Penggunaan Aplikasi Digital BPOM Mobile</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Guna memudahkan verifikasi orisinalitas produk kosmetika secara cepat di lapangan, gunakan aplikasi telepon pintar gratis resmi bernama **BPOM Mobile**:</p>
+              <ul class="check-list">
+                <li><strong>Fitur Scan QR Code / Barcode:</strong> Buka aplikasi, arahkan modul kamera handphone Anda tepat pada kode batang 2D atau QR Code yang tertera di kemasan luar kosmetika untuk pelacakan identitas otomatis.</li>
+                <li><strong>Pencarian Manual Izin Edar:</strong> Masukkan nomor notifikasi (Contoh: NA12345678901) ke kolom pencarian manual jika barcode fisik rusak.</li>
+                <li><strong>Hasil Deteksi Real-Time:</strong> Jika produk asli terdaftar, layar aplikasi akan menampilkan nama varian sediaan, merek, perusahaan pendaftar, dan status keaktifan izin edar. Jika data tidak ditemukan, waspadalah bahwa produk tersebut merupakan kosmetika ilegal palsu.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu9" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">💀</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Bahaya Produk Ilegal & Pemalsuan</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu9',0)"><div class="ov-icon">🕶️</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Modus Operandi Kosmetik Ilegal</p></div>
+          <div class="ov-card" onclick="switchTab('menu9',1)"><div class="ov-icon">🕵️</div><div class="ov-num" style="background:#F39C12;">B</div><p>Ciri Produk Palsu</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu9"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu9" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">😈</span> A. Modus Operandi Peredaran Kosmetik Ilegal Tanpa Izin Edar</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Sindikat produsen kosmetika ilegal Tanpa Izin Edar (TIE) menjalankan berbagai macam taktik manipulatif modern guna menghindari endusan radar operasi pasar aparat penegak hukum:</p>
+              <ul class="check-list">
+                <li><strong>Penyalahgunaan Platform Digital:</strong> Memanfaatkan celah algoritma e-commerce anonim, akun toko bayangan media sosial, serta menyewa jasa pembuat ulasan bintang lima fiktif (*fake review*) untuk meyakinkan calon korban.</li>
+                <li><strong>Manipulasi Kedok Medis:</strong> Memasang label fiktif berupa jargon "Krim Racikan Dokter Spesialis", "Kosmetika Lulus Uji Lab Farmasi", atau "Formula Klinik Kecantikan Rahasia" guna menutupi ketiadaan izin edar resmi dari BPOM.</li>
+                <li><strong>Klaim Hasil Instant Tidak Rasional:</strong> Menawarkan umpan psikologis berupa janji perubahan instan seperti "Kulit Putih Glowing Permanen Bebas Jerawat dalam 3 Hari" untuk menarik minat konsumen awam.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu9" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🚫</span> B. Karakteristik Fisik & Indrawi Membedakan Produk Palsu</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Produk kosmetika tiruan (palsu) dirakit di industri rumahan kumuh yang tidak higienis dan menggunakan bahan kimia industri non-kosmetik. Kenali ciri fisik indrawinya berikut:</p>
+              <ul class="check-list">
+                <li><strong>Aroma Pewangi Menyengat:</strong> Menggunakan cairan parfum industri dosis tinggi berkadar tajam untuk memanipulasi bau menyengat yang keluar dari besi logam merkuri atau bahan baku basi.</li>
+                <li><strong>Tekstur Rusak Tidak Homogen:</strong> Krim terasa lengket pekat menyerupai lem kayu, berpasir kasar saat dioleskan, atau terpisah antara minyak dan air, serta berwarna kuning atau putih mengkilap mencolok akibat pewarna tekstil (seperti *Rhodamin B*).</li>
+                <li><strong>Kecacatan Cetak Kemasan:</strong> Posisi stiker label miring, jenis huruf (*font*) kemasan tidak konsisten, cetakan tulisan buram/pudar, atau harga jual terlampau murah jatuh ekstrem di bawah harga pasar distributor resmi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu10" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">🧑‍🎤</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Kosmetika & Edukasi Cerdas Remaja</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu10',0)"><div class="ov-icon">🎒</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Fenomena Penggunaan Skincare Remaja</p></div>
+          <div class="ov-card" onclick="switchTab('menu10',1)"><div class="ov-icon">✨</div><div class="ov-num" style="background:#F39C12;">B</div><p>Panduan Skincare Esensial</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu10"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu10" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">📈</span> A. Fenomena Sosial & Dampak Penggunaan Skincare Remaja</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Arus deras tren video kecantikan digital memicu fenomena psikologis FOMO (*Fear of Missing Out*) di kalangan usia muda, di mana banyak remaja sekolah menggunakan produk perawatan penuaan dini (*anti-aging*) berkadar keras yang tidak sesuai dengan perkembangan kulitnya:</p>
+              <ul class="check-list">
+                <li><strong>Hipersensitivitas Dini:</strong> Kulit usia remaja memiliki sawar kulit yang masih berkembang. Paparan bahan aktif kuat seperti *Retinol, Asam Glikolat tinggi*, atau *Hydroquinone* ilegal justru merusak kestabilan sel basal kulit.</li>
+                <li><strong>Efek Rebound Kronis:</strong> Memaksakan bahan eksfoliasi agresif merusak lapisan *acid mantle* alami remaja, memicu kondisi iritasi kronis, kemerahan permanen, serta memicu pertumbuhan jerawat hormonal pubertas yang jauh lebih parah.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu10" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🌸</span> B. Panduan Tahapan Skincare Esensial Bagi Remaja</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Badan Pengawas Obat dan Makanan (BPOM) menganjurkan konsep perawatan wajah minimalis berbasis **Basic Skincare Routine** yang hanya terdiri dari 3 pilar pertahanan esensial:</p>
+              <ol class="check-list">
+                <li><strong>1. Cleansing (Pembersihan Lembut):</strong> Menggunakan sabun pembersih wajah berformula ringan, berlabel *pH-balanced* (sekitar 5.5), bebas deterjen SLS, guna meluruhkan debu sekolah tanpa membuat kulit kering tertarik.</li>
+                <li><strong>2. Moisturizing (Pelembab Ringan):</strong> Mengaplikasikan pelembab bertekstur gel bening berbasis air (*water-based*) yang mengandung komponen menenangkan untuk menyuplai hidrasi tanpa menyumbat folikel minyak remaja.</li>
+                <li><strong>3. Protecting (Perlindungan Tabir Surya):</strong> Wajib hukumnya menggunakan produk tabir surya (*sunscreen*) dengan kadar minimal SPF 30 dan PA++ di pagi dan siang hari untuk membentengi sel kulit remaja dari kerusakan radiasi UV matahari saat beraktivitas di luar ruangan.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-menu11" class="page">
+        <div class="menu-header">
+          <span class="mh-icon">📢</span>
+          <div><div style="font-size:0.8rem;opacity:0.8;margin-bottom:2px;"></div><h2>Strategi Penyuluhan & Pemberdayaan</h2></div>
+        </div>
+        <div class="overview-cards">
+          <div class="ov-card" onclick="switchTab('menu11',0)"><div class="ov-icon">🎯</div><div class="ov-num" style="background:#E74C3C;">A</div><p>Metode Edukasi Publik</p></div>
+          <div class="ov-card" onclick="switchTab('menu11',1)"><div class="ov-icon">🤝</div><div class="ov-num" style="background:#F39C12;">B</div><p>Pemberdayaan Kader Kosmetik</p></div>
+        </div>
+        <div class="tab-content-area">
+          <div class="tab-hint" id="hint-menu11"><p>Klik salah satu kartu di atas untuk melihat penjelasannya</p></div>
+          <div class="tab-panel" data-menu="menu11" data-idx="0">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">🗣️</span> A. Metode Penyuluhan Publik yang Kreatif & Interaktif</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Untuk mentransfer pemahaman mengenai keamanan kosmetika ke dalam berbagai macam segmentasi demografi masyarakat secara mangkus, diperlukan ragam saluran strategi penyuluhan modern:</p>
+              <ul class="check-list">
+                <li><strong>Sistem Informasi Interaktif:</strong> Memanfaatkan portal dasbor web kesehatan digital berbasis visual yang menarik perhatian masyarakat agar belajar secara mandiri.</li>
+                <li><strong>Infografis Singkat Sosial Media:</strong> Menyebarkan materi edukasi berupa video pendek dan infografis berwarna mencolok lewat platform digital populer untuk menjangkau kelompok usia muda.</li>
+                <li><strong>Bedah Produk Langsung (Workshop):</strong> Menyelenggarakan sosialisasi tatap muka langsung di balai desa, posyandu, atau sekolah dengan membawa contoh kemasan kosmetik untuk mempraktikkan simulasi cek KLIK secara real-time.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tab-panel" data-menu="menu11" data-idx="1">
+            <div class="card">
+              <div class="card-title"><span class="ct-icon">👑</span> B. Pembentukan Kader Duta Kosmetik Aman Nasional</div>
+              <p style="font-size:0.83rem;color:var(--text-gray);line-height:1.6;margin-bottom:12px;">Strategi jangka panjang yang digagas guna melipatgandakan dampak literasi adalah membentuk struktur agen perubahan (*Agent of Change*) terstruktur di masyarakat:</p>
+              <ul class="check-list">
+                <li><strong>Pemberdayaan Lintas Sektor:</strong> Melatih perwakilan terpilih dari organisasi Pramuka (Saka Bakti Husada), kalangan mahasiswa farmasi, guru sekolah, hingga penggerak Ibu-Ibu PKK tingkat kelurahan.</li>
+                <li><strong>Penyebaran Informasi Multiplier Effect:</strong> Anggota masyarakat yang telah tersertifikasi menjadi **Kader Duta Kosmetik Aman** ini bertugas menyebarkan ilmu pengetahuannya di lingkungan keluarga, tetangga, dan rekan sejawatnya.</li>
+                <li><strong>Kemandirian Pengawasan Masyarakat:</strong> Melalui kaderisasi ini, masyarakat tidak lagi pasif melainkan aktif membangun barikade mandiri untuk menolak peredaran kosmetika ilegal berbahaya di lingkungannya demi mewujudkan masyarakat yang sehat dan cerdas.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div> 
+    </main>
+  </div>
+  
+ <script src="script.js"></script> 
+<div id="modalTentang" class="modal-overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 999999; justify-content: center; align-items: center; display: none;">
+    
+    <div class="card" style="max-width: 500px; width: 85%; position: relative; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+        
+        <button onclick="closeModal()" style="position: absolute; top: 15px; right: 20px; border: none; background: transparent; cursor: pointer; font-size: 24px; color: var(--text-dark);">&times;</button>
+        
+        <h2 style="margin-top: 0; color: var(--primary);">Tentang SkinSafe</h2>
+        
+        <div id="kontenTentang">
+            <p style="text-align: justify; line-height: 1.6; color: var(--text-gray); font-size: 15px;">
+                SkinSafe merupakan sistem informasi monitoring dan pengelolaan kosmetika serta skincare yang dirancang untuk membantu masyarakat memilih produk yang aman dan sesuai kebutuhan. 
+                Sistem ini menyediakan informasi mengenai kandungan produk, keamanan bahan, izin edar, serta potensi risiko penggunaan kosmetika. 
+                Dengan memanfaatkan teknologi digital, SkinSafe membantu pengguna memperoleh informasi secara cepat, akurat, dan mudah dipahami sehingga dapat meningkatkan kesadaran serta keamanan dalam penggunaan produk kosmetika dan skincare di era modern.
+            </p>
+</div> </div> </div> </div> <div id="page-profil" class="page" style="display: none;">
+        <div class="menu-header">
+          <h2>👥 Profil Tim</h2>
+        </div>
+        
+<div class="profil-grid">
+          
+          <div class="profil-card" style="padding: 10px; display: flex; flex-direction: column; height: 100%;">
+            <div style="width: 100%; aspect-ratio: 1/1; overflow: hidden; border-radius: 8px 8px 0 0; margin-bottom: 12px; background: #eee; border-bottom: 1px solid #eee;">
+              <img src="foto Nurul.jpeg" alt="Foto Ketua" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+            </div>
+            <div style="padding: 0 8px 12px 8px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start;">
+              <h3 style="margin: 0 0 10px 0; font-size: 1.05rem; color: var(--text-dark); font-weight: 700;">Nurul Sholikah</h3>
+              <p style="font-size: 0.8rem; color: var(--text-gray); margin: 0; font-family: 'Nunito', sans-serif; text-align: justify; line-height: 1.5;">Nurul Sholikah lahir di Blora pada 26 Desember 2003 dan saat ini menempuh pendidikan S1 Farmasi di Sekolah Tinggi Ilmu Farmasi Nusaputera. Ia memiliki minat pada bidang kesehatan, khususnya terkait penggunaan obat dan kosmetika yang aman dan rasional. Selain itu, Nurul Sholikah juga mengembangkan sistem informasi Skin Safe sebagai media edukasi mengenai penggunaan kosmetika dan skincare yang aman, tepat, dan sesuai ketentuan guna membantu meningkatkan literasi kesehatan masyarakat.</p>
+            </div>
+          </div>
+
+          <div class="profil-card" style="padding: 10px; display: flex; flex-direction: column; height: 100%;">
+            <div style="width: 100%; aspect-ratio: 1/1; overflow: hidden; border-radius: 8px 8px 0 0; margin-bottom: 12px; background: #eee; border-bottom: 1px solid #eee;">
+              <img src="foto Mutia.jpeg" alt="Foto Anggota 2" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+            </div>
+            <div style="padding: 0 8px 12px 8px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start;">
+              <h3 style="margin: 0 0 10px 0; font-size: 1.05rem; color: var(--text-dark); font-weight: 700;">Mutia Latifa Mardiana</h3>
+              <p style="font-size: 0.8rem; color: var(--text-gray); margin: 0; font-family: 'Nunito', sans-serif; text-align: justify; line-height: 1.5;">Mutia Latifa Mardiana lahir di Semarang pada 14 Januari 2005 dan saat ini sedang menempuh pendidikan di Sekolah Tinggi Ilmu Farmasi Nusaputera Semarang. Ia memiliki minat di bidang kefarmasian, khususnya terkait kosmetika, keamanan bahan, dan perawatan kulit. Dalam pengembangan Skin Safe, ia turut berkontribusi dalam penyusunan dan pengembangan media edukasi yang menyediakan informasi mengenai penggunaan kosmetika dan skincare yang aman serta sesuai ketentuan yang berlaku. Melalui sistem tersebut, Mutia Latifa Mardiana berharap dapat membantu meningkatkan pemahaman masyarakat tentang pentingnya penggunaan produk kosmetika secara tepat dan rasional.</p>
+            </div>
+          </div>
+
+          <div class="profil-card" style="padding: 10px; display: flex; flex-direction: column; height: 100%;">
+            <div style="width: 100%; aspect-ratio: 1/1; overflow: hidden; border-radius: 8px 8px 0 0; margin-bottom: 12px; background: #eee; border-bottom: 1px solid #eee;">
+              <img src="foto Aninda.jpeg" alt="Foto Anggota 3" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+            </div>
+            <div style="padding: 0 8px 12px 8px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start;">
+              <h3 style="margin: 0 0 10px 0; font-size: 1.05rem; color: var(--text-dark); font-weight: 700;">Aninda Putri Mulyaningtyas</h3>
+              <p style="font-size: 0.8rem; color: var(--text-gray); margin: 0; font-family: 'Nunito', sans-serif; text-align: justify; line-height: 1.5;">Aninda Putri Mulyaningtyas lahir pada 25 Januari 2005 dan saat ini sedang menempuh pendidikan di Sekolah Tinggi Ilmu Farmasi Nusaputera Semarang. Ia memiliki ketertarikan di bidang kefarmasian, terutama pada formulasi sediaan, keamanan bahan, dan kosmetika. Dalam pengembangan Skin Safe, ia berperan dalam penyediaan materi serta pengembangan sistem edukasi terkait penggunaan kosmetika dan skincare yang aman dan sesuai ketentuan. Melalui sistem ini, Aninda Putri Mulyaningtyas berharap dapat mendukung peningkatan pengetahuan masyarakat mengenai pemilihan dan penggunaan produk kosmetika yang tepat dan aman.</p>
+            </div>
+          </div>
+
+          <div class="profil-card" style="padding: 10px; display: flex; flex-direction: column; height: 100%;">
+            <div style="width: 100%; aspect-ratio: 1/1; overflow: hidden; border-radius: 8px 8px 0 0; margin-bottom: 12px; background: #eee; border-bottom: 1px solid #eee;">
+              <img src="foto Maywinarcel.jpeg" alt="Foto Anggota 4" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+            </div>
+            <div style="padding: 0 8px 12px 8px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start;">
+              <h3 style="margin: 0 0 10px 0; font-size: 1.05rem; color: var(--text-dark); font-weight: 700;">Maywinarcel Imut Tasya Chika Angelina</h3>
+              <p style="font-size: 0.8rem; color: var(--text-gray); margin: 0; font-family: 'Nunito', sans-serif; text-align: justify; line-height: 1.5;">Maywinarcel Imut Tasya Chika Angelina lahir di Kebumen pada 24 Mei 2007 dan saat ini menempuh pendidikan di Sekolah Tinggi Ilmu Farmasi Nusaputera Semarang. Ia memiliki ketertarikan pada bidang kesehatan, khususnya terkait kosmetika dan skincare yang aman. Selain aktif dalam kegiatan akademik, ia juga turut berkontribusi dalam pengembangan Skin Safe, yaitu sistem informasi edukasi mengenai penggunaan kosmetika dan skincare yang aman, tepat, dan sesuai regulasi. Melalui pengembangan sistem tersebut, ia berharap dapat membantu meningkatkan pemahaman masyarakat mengenai pentingnya penggunaan produk kosmetika yang aman dan rasional.</p>
+            </div>
+          </div>
+
+        </div>
+    </main>
